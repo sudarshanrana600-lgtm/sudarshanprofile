@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sudarshan Rana | Digital Entrepreneur & Founder of Himalayan Digitals</title>
+<meta name="description" content="Portfolio of Sudarshan Rana, digital marketer, freelancer and Founder & CEO of Himalayan Digitals, Kathmandu, Nepal.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0F172A;--bg2:#0b1226;--tx:#e6edf7;--mut:#9fb0cc;--gl1:rgba(255,255,255,.12);--gl2:rgba(255,255,255,.03);--bd:rgba(255,255,255,.18);--hi:rgba(255,255,255,.35);--shd:rgba(0,0,0,.35);--a:#3B82F6;--cy:#06B6D4;--c:#06B6D4;--b:#3B82F6;--ex:#1e3a8a;--nm:#bfe9ff;--g:linear-gradient(90deg,#3B82F6,#06B6D4);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{--bg:#e8f0fb;--bg2:#f4f8ff;--tx:#0f172a;--mut:#475569;--gl1:rgba(255,255,255,.9);--gl2:rgba(255,255,255,.5);--bd:rgba(59,130,246,.28);--hi:#fff;--shd:rgba(15,23,42,.12);--ex:#93c5fd;--nm:#1d4ed8;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.7 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(600px 400px at 12% 8%,rgba(59,130,246,.3),transparent 70%),radial-gradient(560px 420px at 90% 30%,rgba(6,182,212,.22),transparent 70%),radial-gradient(700px 500px at 40% 100%,rgba(99,102,241,.2),transparent 70%)}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.glass,.card,.nav,.btn,.mq,.chipline,input,textarea{background:linear-gradient(135deg,var(--gl1),var(--gl2));-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%)}
+.nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:20;border-bottom:1px solid var(--bd);box-shadow:inset 0 -1px 0 rgba(255,255,255,.05)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 20px}
+.nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;font-size:14px;font-weight:500}
+@media(max-width:860px){.nav ul{display:none}}
+.nav ul a{text-decoration:none;color:var(--mut);transition:color .2s}.nav ul a:hover{color:var(--cy)}
+.logo{font:800 18px Sora,sans-serif;text-decoration:none}
+.grad{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{position:relative;display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 22px;font:600 14px Inter,sans-serif;cursor:pointer;border:1px solid var(--bd);color:var(--tx);text-decoration:none;box-shadow:inset 0 1px 0 var(--hi),0 6px 20px var(--shd);transition:transform .25s,box-shadow .25s,border-color .25s}
+.btn:hover{transform:translateY(-3px);border-color:var(--cy);box-shadow:inset 0 1px 0 var(--hi),0 0 24px rgba(6,182,212,.55)}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+.btn.p{background:var(--g);color:#fff;border:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 0 28px rgba(59,130,246,.6)}
+.btn.p:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 0 40px rgba(6,182,212,.85)}
+#hero{padding:120px 0 64px}
+.hello{font:600 20px Inter,sans-serif;margin:0;color:var(--mut)}
+.chipline{display:inline-block;border:1px solid var(--bd);color:var(--cy);border-radius:999px;padding:5px 16px;font-size:13px;font-weight:600;margin-bottom:18px;box-shadow:inset 0 1px 0 var(--hi)}
+.nw{perspective:1000px}
+.name{font:800 clamp(34px,10.5vw,112px)/1 Sora,sans-serif;text-transform:uppercase;letter-spacing:-.03em;margin:6px 0 0;color:var(--nm);transform-style:preserve-3d;transition:transform .12s ease-out;
+text-shadow:1px 1px 0 var(--ex),2px 2px 0 var(--ex),3px 3px 0 var(--ex),4px 4px 0 var(--ex),5px 5px 0 var(--ex),6px 6px 0 var(--ex),7px 7px 0 var(--ex),8px 8px 0 var(--ex),9px 9px 0 var(--ex),10px 10px 0 var(--ex),0 0 50px rgba(6,182,212,.55)}
+.name span{display:block}
+.hero2{display:grid;gap:40px;grid-template-columns:1.4fr 1fr;align-items:center;margin-top:40px}
+@media(max-width:820px){.hero2{grid-template-columns:1fr}}
+.row{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
+.pic{width:min(280px,72vw);aspect-ratio:4/5;margin:auto;border:4px solid transparent;border-radius:30px;background:linear-gradient(var(--bg2),var(--bg2)) padding-box,linear-gradient(135deg,#3B82F6,#06B6D4,#3B82F6) border-box;box-shadow:0 0 30px rgba(59,130,246,.6),0 0 80px rgba(6,182,212,.35);animation:glow 4s ease-in-out infinite;display:flex;align-items:center;justify-content:center;overflow:hidden;font:800 76px Sora,sans-serif;color:var(--cy)}
+@keyframes glow{50%{box-shadow:0 0 44px rgba(6,182,212,.85),0 0 110px rgba(59,130,246,.5)}}
+.pic img{width:100%;height:100%;object-fit:cover}
+section.s{padding:76px 0}
+h2{font:700 clamp(28px,4vw,42px)/1.15 Sora,sans-serif;margin:0 0 32px;letter-spacing:-.02em}
+h2::after{content:"";display:block;width:72px;height:4px;border-radius:4px;margin-top:12px;background:var(--g);box-shadow:0 0 16px var(--cy)}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));perspective:1000px}
+.card{position:relative;border:1px solid var(--bd);border-radius:22px;padding:22px;box-shadow:inset 0 1px 0 var(--hi),inset 0 -1px 0 rgba(255,255,255,.04),0 16px 40px var(--shd);transition:transform .15s,border-color .3s,box-shadow .3s;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:radial-gradient(240px circle at var(--mx,25%) var(--my,0%),rgba(6,182,212,.22),transparent 60%),linear-gradient(115deg,rgba(255,255,255,.16),transparent 38%)}
+.card:hover{border-color:rgba(6,182,212,.7);box-shadow:inset 0 1px 0 var(--hi),0 0 30px rgba(6,182,212,.3),0 16px 40px var(--shd)}
+.card h3{margin:0 0 6px;font:600 18px Sora,sans-serif}
+.mut{color:var(--mut);font-size:15px}
+.rv{opacity:0;transform:translateY(28px);filter:blur(6px);transition:opacity .7s,transform .7s,filter .7s}.rv.on{opacity:1;transform:none;filter:none}
+.tl{position:relative;display:grid;gap:20px;padding-left:32px}
+.tl::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(#3B82F6,#06B6D4);box-shadow:0 0 12px var(--cy)}
+.tl .card{overflow:visible}
+.tl .card::after{content:"";position:absolute;left:-33px;top:26px;width:12px;height:12px;border-radius:50%;background:var(--cy);box-shadow:0 0 14px var(--cy)}
+.bar{height:8px;border-radius:9px;background:rgba(255,255,255,.1);margin-top:12px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:9px;background:var(--g);box-shadow:0 0 12px var(--cy);transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.mq{overflow:hidden;border-block:1px solid var(--bd);padding:14px 0;white-space:nowrap;color:var(--mut);font-weight:500}
+.mq div{display:inline-block;animation:mq 30s linear infinite}
+.mq span{margin:0 24px}.mq span::before{content:"◆ ";color:var(--cy)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.chips .btn[aria-pressed=true]{background:var(--g);color:#fff;border:0;box-shadow:0 0 22px rgba(59,130,246,.6)}
+.ph{height:150px;border-radius:14px;margin-bottom:12px;border:1px solid var(--bd);background:linear-gradient(135deg,rgba(59,130,246,.3),rgba(6,182,212,.18)),repeating-linear-gradient(45deg,transparent 0 10px,rgba(255,255,255,.05) 10px 20px);display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--mut)}
+.ico{width:48px;height:48px;border-radius:14px;border:1px solid var(--bd);display:flex;align-items:center;justify-content:center;font-size:24px;background:linear-gradient(135deg,rgba(59,130,246,.35),rgba(6,182,212,.25));box-shadow:inset 0 1px 0 var(--hi);margin-bottom:12px}
+label{display:block;font-size:14px;font-weight:500;color:var(--mut)}
+input,textarea{width:100%;margin-top:5px;padding:11px 14px;border-radius:12px;border:1px solid var(--bd);color:var(--tx);font:inherit;font-size:16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.1)}
+.stack{display:grid;gap:16px}
+#contact .grid{perspective:none}#contact .card{transform:none!important;transition:border-color .3s,box-shadow .3s}#contact .card::before{background:linear-gradient(115deg,rgba(255,255,255,.12),transparent 38%)}
+footer{border-top:1px solid var(--bd);padding:32px 0;font-size:15px}
+#top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;display:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none;filter:none}}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<header class="nav"><div class="wrap">
+<a class="logo grad" href="#hero">Sudarshan Rana</a>
+<ul id="links"></ul>
+<span><a class="btn p" href="#contact" style="padding:8px 18px">Hire Me</a> <button class="btn" id="theme" aria-label="Toggle dark or light mode" style="padding:8px 14px">◐</button></span>
+</div></header>
+
+<section id="hero"><div class="wrap">
+<span class="chipline">Founder & CEO, Himalayan Digitals · Kathmandu, Nepal</span>
+<p class="hello">Hi, I’m</p>
+<div class="nw"><h1 class="name" id="name"><span>Sudarshan</span><span>Rana</span></h1></div>
+<div class="hero2"><div>
+<p style="font:700 clamp(20px,3vw,28px) Sora,sans-serif;margin:0;min-height:1.5em"><span id="typed" class="grad"></span><span style="color:var(--c)">▍</span></p>
+<p style="font-size:19px;font-style:italic;margin:10px 0">Turning Ideas Into Digital Experiences.</p>
+<p class="mut" style="max-width:520px;font-size:17px">I build digital solutions, run marketing campaigns and create content with modern tools and AI.</p>
+<div class="row"><a class="btn p" href="#projects">Explore My Work</a><a class="btn" id="cvdl" download>Download My CV</a><a class="btn" href="#contact">Contact Me</a></div>
+<div class="row" id="soc"></div>
+</div>
+<div class="pic" id="photo"></div></div></div></section>
+
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<div class="wrap">
+<section class="s" id="about"><h2>About Me</h2><div class="grid" style="grid-template-columns:2fr 1fr"><div id="aboutt" class="mut rv" style="font-size:17px"></div><div id="stats" class="stack"></div></div></section>
+<section class="s" id="education"><h2>Education</h2><div class="tl" id="edu"></div></section>
+<section class="s" id="experience"><h2>Internships & Experience</h2><div class="tl" id="exp"></div></section>
+<section class="s" id="skills"><h2>Skills</h2><div class="grid" id="sk"></div></section>
+<section class="s" id="services"><h2>Services</h2><div class="grid" id="sv"></div></section>
+<section class="s" id="projects"><h2>Projects & Portfolio</h2><div class="chips" id="chips"></div><div class="grid" id="pj"></div></section>
+<section class="s" id="himalayan"><h2>Himalayan Digitals</h2><div class="card rv"><p class="grad" style="font-size:26px;font-weight:700;margin:0">Your Trusted Digital Partner</p><p>Founder & CEO: Sudarshan Rana</p><p class="mut">A digital services business focused on providing digital solutions and premium digital services to customers.</p><a class="btn p" id="biz" target="_blank" rel="noopener">Visit Himalayan Digitals</a></div></section>
+<section class="s" id="contact"><h2>Contact</h2><div class="grid">
+<div class="stack"><div class="card">✉ <a id="em"></a></div><div class="card">💬 <a id="wa" target="_blank" rel="noopener"></a></div><div class="card">📍 Kathmandu, Nepal</div></div>
+<form class="card stack" id="cf"><label>Name<input name="n" required></label><label>Email<input name="e" type="email" required></label><label>Subject<input name="s" required></label><label>Message<textarea name="m" rows="4" required></textarea></label><button class="btn p" type="submit" style="justify-self:start">Send Message</button><p class="mut" id="cmsg" role="status" style="margin:0">This opens your email app with the message ready to send.</p></form></div></section>
+</div>
+<footer><div class="wrap"><b class="grad">Sudarshan Rana</b> · Turning Ideas Into Digital Experiences.<br><span id="fe" class="mut"></span><br><span class="mut">© 2026 Sudarshan Rana. All rights reserved.</span></div></footer>
+<button class="btn p" id="top" aria-label="Back to top" onclick="scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+// ✏️ EDIT YOUR CONTENT HERE
+const D={
+ email:"himalyangigitals1@gmail.com",wa:"+977 9713746286",cvFile:"",photo:"",bizLink:"",
+ social:{Facebook:"",Instagram:"",LinkedIn:""},
+ titles:["Digital Entrepreneur","Freelancer","Digital Marketer","Technology Enthusiast"],
+ about:["I am a digital entrepreneur from Kathmandu with a strong interest in technology, digital marketing, creative design, AI tools and building businesses online.","As Founder & CEO of Himalayan Digitals, I help customers with digital services and online solutions, while continuously developing my technical and professional skills."],
+ stats:[["Projects completed","—"],["Happy clients","—"],["Years of experience","—"]],
+ edu:[["SEE – Secondary Education","Grade 10 · GPA 3.51 · Nepal"],["Class 12 – Computer Engineering","Grade 11–12 · Studied Computer Engineering · Nepal"],["BBS – Bachelor of Business Studies","Major: Finance (4th year) · Nepal"]],
+ exp:[["Intern · Nepal Telecom, Nepal","3 Months","Practical exposure to a professional telecommunications organization. Add your responsibilities here."],["Intern · BBY SMM Digital Marketing","","Internship experience in digital marketing. Add your responsibilities here."],["Founder & CEO · Himalayan Digitals","Present","Digital services, customer communication, creative content, online business management and digital solutions."]],
+ skills:[["Canva & Graphic Design",80],["AI Tools: ChatGPT, Claude, Gemini, Google AI Studio",80],["Facebook & Instagram Ads",75],["Digital Marketing",75],["Social Media Management",75],["Content Creation",75],["MS Word & Excel",70],["Data Entry & Typing",80],["Website Design",60],["Computer & Technology Skills",75]],
+ services:[["🎨","Graphic Design","Clean, on-brand visuals for print and social."],["📱","Social Media Management","Planning, posting and growing your pages."],["📣","Facebook & Instagram Advertising","Targeted ad campaigns that reach the right people."],["🖌️","Canva Design","Posters, banners, menus and presentations."],["🤖","AI-Powered Content Creation","Faster captions, copy and creative with AI tools."],["🚀","Digital Business Solutions","Getting your business set up and working online."],["🌐","Website Design","Simple, responsive websites for small businesses."]],
+ projects:[["Himalayan Digitals","Business","Digital services business."],["Social Media Ad Campaigns","Marketing","Add details."],["Canva Graphic Designs","Design","Add details."],["AI Creative Projects","AI","Add details."],["Facebook & Instagram Ad Creatives","Marketing","Add details."],["Website Design Projects","Web","Add details."]]
+};
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const R=document.documentElement;
+$("#theme").onclick=()=>{const l=R.dataset.theme==="light";R.dataset.theme=l?"dark":"light";try{localStorage.setItem("theme",R.dataset.theme)}catch(e){}};
+try{const t=localStorage.getItem("theme");if(t)R.dataset.theme=t}catch(e){}
+$("#links").innerHTML=["about","education","experience","skills","services","projects","contact"].map(i=>`<li><a href="#${i}" onclick="event.preventDefault();document.getElementById('${i}').scrollIntoView({behavior:'smooth'})">${i[0].toUpperCase()+i.slice(1)}</a></li>`).join("");
+document.querySelectorAll('.hero a[href^="#"],.nav .btn[href^="#"],.logo').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.getAttribute("href").slice(1)).scrollIntoView({behavior:"smooth"})});
+$("#cvdl").href=D.cvFile||"#";$("#cvdl").onclick=e=>{if(!D.cvFile){e.preventDefault();alert("Your CV file isn’t added yet. Set cvFile in the page data.")}};
+$("#photo").innerHTML=D.photo?`<img src="${esc(D.photo)}" alt="Sudarshan Rana">`:'SR';
+$("#soc").innerHTML=Object.entries(D.social).map(([k,v])=>`<a class="btn" ${v?`href="${esc(v)}" target="_blank" rel="noopener"`:'href="#" onclick="return false"'} style="padding:8px 16px">${k}</a>`).join("");
+$("#mq").innerHTML=(()=>{const h=D.skills.map(s=>`<span>${s[0]}</span>`).join("");return h+h})();
+$("#aboutt").innerHTML=D.about.map(p=>`<p>${p}</p>`).join("");
+$("#stats").innerHTML=D.stats.map(s=>`<div class="card rv"><div class="grad" style="font-size:30px;font-weight:700">${s[1]}</div><div class="mut">${s[0]}</div></div>`).join("");
+$("#edu").innerHTML=D.edu.map(e=>`<div class="card rv"><h3>${e[0]}</h3><div>${e[1]}</div><div class="mut">Dates and status: add details</div></div>`).join("");
+$("#exp").innerHTML=D.exp.map(e=>`<div class="card rv"><h3>${e[0]}</h3><div class="mut">${e[1]}</div><p style="margin:6px 0 0">${e[2]}</p></div>`).join("");
+$("#sk").innerHTML=D.skills.map(s=>`<div class="card rv"><div style="display:flex;justify-content:space-between;gap:8px"><span>${s[0]}</span><span class="mut">${s[1]}%</span></div><div class="bar"><i data-w="${s[1]}"></i></div></div>`).join("");
+$("#sv").innerHTML=D.services.map(s=>`<div class="card rv"><div class="ico">${s[0]}</div><h3>${s[1]}</h3><p class="mut" style="margin:0">${s[2]}</p></div>`).join("");
+let cat="All";const cats=["All",...new Set(D.projects.map(p=>p[1]))];
+function pj(){$("#chips").innerHTML=cats.map(c=>`<button class="btn" aria-pressed="${c===cat}" onclick="cat='${c}';pj()">${c}</button>`).join("");$("#pj").innerHTML=D.projects.filter(p=>cat==="All"||p[1]===cat).map(p=>`<div class="card rv on"><div class="ph">Image placeholder</div><span class="mut" style="color:var(--cy)">${p[1]}</span><h3>${p[0]}</h3><p class="mut" style="margin:4px 0 0">${p[2]}</p></div>`).join("");tilt()}
+$("#em").textContent=D.email;$("#em").href="mailto:"+D.email;$("#fe").textContent=D.email+" · "+D.wa;
+$("#wa").textContent=D.wa;$("#wa").href="https://wa.me/"+D.wa.replace(/\D/g,"");
+$("#biz").href=D.bizLink||"#";$("#biz").onclick=e=>{if(!D.bizLink){e.preventDefault();alert("Add your website or social link in the page data (bizLink).")}};
+$("#cf").onsubmit=e=>{e.preventDefault();const f=e.target;location.href=`mailto:${D.email}?subject=${encodeURIComponent(f.s.value)}&body=${encodeURIComponent(f.m.value+"\n\n— "+f.n.value+" ("+f.e.value+")")}`;$("#cmsg").textContent="Opening your email app…"};
+// 3D tilt cards (desktop pointers only)
+function tilt(){if(!matchMedia("(hover:hover)").matches)return;document.querySelectorAll(".card:not([data-t])").forEach(c=>{if(c.closest("#contact"))return;c.dataset.t=1;c.onmousemove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.transform=`perspective(800px) rotateY(${(x-.5)*12}deg) rotateX(${(.5-y)*12}deg) translateZ(8px)`;c.style.setProperty("--mx",x*100+"%");c.style.setProperty("--my",y*100+"%")};c.onmouseleave=()=>c.style.transform=""})}
+pj();
+// typing
+(()=>{let i=0,n=0,up=true;const el=$("#typed");setInterval(()=>{const t=D.titles[i];if(up){n++;if(n>=t.length){up=false;n=t.length+14}}else{n--;if(n<=0){up=true;i=(i+1)%D.titles.length;n=0}}el.textContent=t.slice(0,Math.min(n,t.length))||"\u00A0"},80)})();
+// reveal + skill bars
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("on");x.target.querySelectorAll("i[data-w]").forEach(b=>b.style.width=b.dataset.w+"%");io.unobserve(x.target)}}),{threshold:.15});
+document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+addEventListener("scroll",()=>$("#top").style.display=scrollY>700?"block":"none");
+// floating particles (lightweight 2D canvas)
+(()=>{const c=$("#bg"),x=c.getContext("2d");let W,H,P=[],vis=true,calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const init=()=>{W=c.width=innerWidth;H=c.height=innerHeight;const n=Math.min(70,Math.floor(W*H/22000));P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3,r:Math.random()*1.8+.6}))};
+init();addEventListener("resize",init);document.addEventListener("visibilitychange",()=>vis=!document.hidden);
+(function f(){requestAnimationFrame(f);if(!vis)return;x.clearRect(0,0,W,H);
+for(let i=0;i<P.length;i++){const p=P[i];if(!calm){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}
+x.fillStyle="rgba(125,211,252,.75)";x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fill();
+for(let j=i+1;j<P.length;j++){const q=P[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<110){x.strokeStyle=`rgba(59,130,246,${.25*(1-d/110)})`;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}}})();
+})();
+// 3D name follows the pointer
+(()=>{const n=$("#name");if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;addEventListener("pointermove",e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;n.style.transform=`rotateY(${x*16}deg) rotateX(${-y*12}deg)`})})();
+</script>
+</body>
+</html>
